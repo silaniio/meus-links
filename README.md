@@ -81,7 +81,6 @@ Desenvolver uma página de links que centralize minha presença digital, conecta
 - LinkedIn: [linkedin.com/in/silaniio](https://www.linkedin.com/in/silaniio/)
 - Instagram: [instagram.com/silaniio](https://www.instagram.com/silaniio/)
 - GitHub: [github.com/silaniio](https://github.com/silaniio/)
-- WhatsApp: [https://web.whatsapp.com](https://wa.me/5581998605443/)
 
 ---
 
